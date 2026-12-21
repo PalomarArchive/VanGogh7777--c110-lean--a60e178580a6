@@ -1,0 +1,53 @@
+version: v0.4
+project:
+  name: Six-state reconstruction of Kramers ground-space geometry from energy minima
+  description: >-
+    Five statements for ordinary spectroscopy with a common Kramers structure.
+    A data-only protocol reconstructs the ground-space geometry, including an
+    exact two-label specialization. A matching pair of fixtures has identical
+    static width-five spectra and adaptive transcripts and yields a uniform
+    projector-error floor at width five.
+  authors: [Mark Gladden]
+  responsible_maintainers:
+  - name: Mark Gladden
+    github: VanGogh7777
+  license: Apache-2.0
+classification:
+  arxiv: [math-ph]
+  msc2020: ["81Q10", "15A18"]
+sources:
+- type: paper
+  title: Six-state reconstruction of Kramers ground-space geometry from energy minima
+  authors: [Mark Gladden]
+  id: sha256:ba3cef586e12dd87453ca36f75ac485692091b8a7e30ba1f91a8c5d11b3a515d
+  location: v0.3, Sections 4–5 and Appendix D
+  relationship: formalizes
+  note: The included PDF is the original v0.3 manuscript. The selection is confined to ordinary spectroscopy.
+status:
+  scope: Ordinary raw protocol, two-label recovery, and matching static, adaptive, and quantitative width-five obstructions.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: [propext, Classical.choice, Quot.sound]
+  main_results:
+  - declaration: C110.SingleStrength.PrivatePreflight.uniform_ordinary_raw_protocol
+    file: LeanPool/OrdinaryKramers/NativeJoint.lean
+    comparator_config: comparator.json
+  - declaration: C110.SingleStrength.two_label_achieves_requested_accuracy
+    file: LeanPool/OrdinaryKramers/NativeAcquisition.lean
+    comparator_config: comparator.json
+  - declaration: C110.MatchingFixture.actual_width_five_static_spectra
+    file: LeanPool/OrdinaryKramers/NativeLower.lean
+    comparator_config: comparator.json
+  - declaration: C110.MatchingFixture.adaptive_transcript_unchanged
+    file: LeanPool/OrdinaryKramers/NativeLower.lean
+    comparator_config: comparator.json
+  - declaration: C110.MatchingFixture.no_adaptive_width_five_uniform_accuracy
+    file: LeanPool/OrdinaryKramers/NativeLower.lean
+    comparator_config: comparator.json
+automation:
+  methods:
+  - method: other
+  notes: AI-assisted proof development and validation under Mark Gladden's direction.
+review:
+  status: mechanical-only
+  notes: The protected local Comparator and independent local kernel checks passed on the frozen inputs.

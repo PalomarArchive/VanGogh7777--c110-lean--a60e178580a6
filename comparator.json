@@ -1,0 +1,17 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "C110.SingleStrength.PrivatePreflight.uniform_ordinary_raw_protocol",
+    "C110.SingleStrength.two_label_achieves_requested_accuracy",
+    "C110.MatchingFixture.actual_width_five_static_spectra",
+    "C110.MatchingFixture.adaptive_transcript_unchanged",
+    "C110.MatchingFixture.no_adaptive_width_five_uniform_accuracy"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "definition_names": []
+}
